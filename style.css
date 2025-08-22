@@ -1,0 +1,50 @@
+/* Minimal black-gold cinematic theme */
+:root {
+  --bg: #0b0b0b;
+  --text: #e7e7e7;
+  --muted: #b3b3b3;
+  --card: #121212;
+  --border: #1f1f1f;
+  --gold1: #c6a15b;
+  --gold2: #f2d17a;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; background: var(--bg); color: var(--text);
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji;
+}
+a { color: var(--gold2); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.site-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 24px; border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; background: rgba(11,11,11,.85); backdrop-filter: blur(8px);
+}
+.logo {
+  font-family: Montserrat, sans-serif;
+  font-weight: 900; font-size: 22px; letter-spacing: 1px;
+  background: linear-gradient(135deg, var(--gold1), var(--gold2));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.nav a { margin-left: 18px; font-weight: 600; color: var(--text); }
+.nav a.active { color: var(--gold2); }
+.nav .cta { padding: 6px 12px; border:1px solid var(--border); border-radius: 10px; }
+.container { max-width: 960px; margin: 0 auto; padding: 32px 20px; }
+.hero { text-align: center; margin: 32px 0 24px; }
+.hero h1 { font-family: Montserrat, sans-serif; font-size: 56px; margin: 0 0 8px; }
+.hero .gold {
+  background: linear-gradient(135deg, var(--gold1) 0%, var(--gold2) 60%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.tagline { color: var(--muted); font-size: 18px; }
+.grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px; margin-top: 24px;
+}
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.00));
+  border: 1px solid var(--border); border-radius: 16px; padding: 18px;
+}
+.card h2 { margin-top: 0; }
+.notice { margin-top: 24px; color: var(--muted); }
+.site-footer { border-top: 1px solid var(--border); padding: 18px 24px; text-align: center; color: var(--muted); }

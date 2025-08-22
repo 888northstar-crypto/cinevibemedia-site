@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CineVibeMedia — Privacy Policy</title>
+  <meta name="description" content="CineVibeMedia Privacy Policy">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">CVM</div>
+    <nav class="nav">
+      <a href="./">About</a>
+      <a class="active" href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Privacy Policy</h1>
+    <p>Last updated: <span id="date"></span></p>
+
+    <p><strong>EN:</strong> We respect your privacy. We only request permissions necessary to authenticate and publish content via our automation workflows (e.g., OAuth tokens for YouTube, TikTok, Facebook/Instagram). We do not sell personal data. You may revoke permissions at any time via each platform’s settings.</p>
+    <p>Data we may process: account identifiers provided by platforms, access tokens, and content metadata needed to publish posts. Logs are retained only for troubleshooting and compliance with platform policies.</p>
+
+    <p><strong>TH:</strong> เราเคารพความเป็นส่วนตัวของคุณ โดยจะขอสิทธิ์เท่าที่จำเป็นเพื่อใช้ยืนยันตัวตนและโพสต์คอนเทนต์ผ่านระบบอัตโนมัติ (เช่น โทเค็น OAuth สำหรับ YouTube, TikTok, Facebook/Instagram) เราไม่ขายข้อมูลส่วนบุคคล คุณสามารถเพิกถอนสิทธิ์ได้ทุกเมื่อผ่านหน้า Settings ของแต่ละแพลตฟอร์ม</p>
+    <p>ข้อมูลที่อาจประมวลผล: ตัวระบุบัญชีที่แพลตฟอร์มให้มา โทเค็นการเข้าถึง และเมทาดาต้าของคอนเทนต์ที่ใช้สำหรับการโพสต์ เก็บบันทึกเพียงเท่าที่จำเป็นเพื่อการแก้ไขปัญหาและปฏิบัติตามนโยบายของแพลตฟอร์ม</p>
+
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:support@cinevibemedia.com">support@cinevibemedia.com</a> (placeholder)</p>
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> CineVibeMedia.</small>
+  </footer>
+
+  <script>
+    const d = new Date();
+    document.getElementById('date').textContent = d.toISOString().split('T')[0];
+    document.getElementById('year').textContent = d.getFullYear();
+  </script>
+</body>
+</html>
